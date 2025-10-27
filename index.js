@@ -11,7 +11,7 @@ const app = express();
 app.use(
   cors({
     //for token credentials
-    origin: "https://lemoz-mern-todo.netlify.app/",
+    origin: "https://lemoz-mern-todo.netlify.app",
     credentials: true,
   })
 );
